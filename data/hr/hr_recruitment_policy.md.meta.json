@@ -1,0 +1,10 @@
+{
+  "doc_id": "hr_recruitment_policy",
+  "title": "Recruitment Policy",
+  "department": "hr",
+  "allowed_roles": [
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
