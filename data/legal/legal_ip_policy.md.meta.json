@@ -1,0 +1,10 @@
+{
+  "doc_id": "legal_ip_policy",
+  "title": "Intellectual Property Policy",
+  "department": "legal",
+  "allowed_roles": [
+    "legal_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
