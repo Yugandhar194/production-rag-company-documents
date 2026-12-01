@@ -1,0 +1,12 @@
+{
+  "doc_id": "hr_employee_handbook",
+  "title": "Standard Working Hours",
+  "department": "hr",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
