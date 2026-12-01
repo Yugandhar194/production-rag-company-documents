@@ -1,0 +1,10 @@
+{
+  "doc_id": "finance_q3_report",
+  "title": "Q3 2025 Revenue",
+  "department": "finance",
+  "allowed_roles": [
+    "finance_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
