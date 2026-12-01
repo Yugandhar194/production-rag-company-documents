@@ -1,0 +1,10 @@
+{
+  "doc_id": "legal_contract_management",
+  "title": "Signed Contract Uploads",
+  "department": "legal",
+  "allowed_roles": [
+    "legal_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
