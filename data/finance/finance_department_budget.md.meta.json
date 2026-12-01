@@ -1,0 +1,10 @@
+{
+  "doc_id": "finance_department_budget",
+  "title": "Approved Operating Budget",
+  "department": "finance",
+  "allowed_roles": [
+    "finance_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
