@@ -1,0 +1,9 @@
+{
+  "doc_id": "legal_vendor_agreement",
+  "title": "Vendor Agreement Clauses",
+  "department": "legal",
+  "allowed_roles": [
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
