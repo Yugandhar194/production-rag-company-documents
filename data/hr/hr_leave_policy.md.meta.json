@@ -1,0 +1,12 @@
+{
+  "doc_id": "hr_leave_policy",
+  "title": "Annual and Sick Leave",
+  "department": "hr",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
