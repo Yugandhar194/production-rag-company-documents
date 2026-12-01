@@ -1,0 +1,10 @@
+{
+  "doc_id": "legal_employment_agreement",
+  "title": "Employment Agreement",
+  "department": "legal",
+  "allowed_roles": [
+    "legal_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
