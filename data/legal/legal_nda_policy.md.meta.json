@@ -1,0 +1,10 @@
+{
+  "doc_id": "legal_nda_policy",
+  "title": "Vendor NDA Requirements",
+  "department": "legal",
+  "allowed_roles": [
+    "legal_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
