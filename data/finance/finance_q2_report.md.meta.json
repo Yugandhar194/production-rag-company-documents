@@ -1,0 +1,9 @@
+{
+  "doc_id": "finance_q2_report",
+  "title": "Q2 2025 Revenue",
+  "department": "finance",
+  "allowed_roles": [
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
