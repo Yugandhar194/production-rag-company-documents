@@ -1,0 +1,12 @@
+{
+  "doc_id": "hr_work_from_home",
+  "title": "Remote Work Policy",
+  "department": "hr",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
