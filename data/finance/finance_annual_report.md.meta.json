@@ -1,0 +1,9 @@
+{
+  "doc_id": "finance_annual_report",
+  "title": "FY2025 Annual Revenue",
+  "department": "finance",
+  "allowed_roles": [
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
