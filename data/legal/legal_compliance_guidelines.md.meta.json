@@ -1,0 +1,10 @@
+{
+  "doc_id": "legal_compliance_guidelines",
+  "title": "Gifts and Compliance Approval",
+  "department": "legal",
+  "allowed_roles": [
+    "legal_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
