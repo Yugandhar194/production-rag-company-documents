@@ -1,0 +1,10 @@
+{
+  "doc_id": "hr_performance_review",
+  "title": "Performance Review Cycle",
+  "department": "hr",
+  "allowed_roles": [
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
