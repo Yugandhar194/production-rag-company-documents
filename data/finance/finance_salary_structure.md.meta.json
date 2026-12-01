@@ -1,0 +1,10 @@
+{
+  "doc_id": "finance_salary_structure",
+  "title": "Confidential Compensation Bands",
+  "department": "finance",
+  "allowed_roles": [
+    "finance_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
