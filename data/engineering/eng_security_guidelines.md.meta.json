@@ -1,0 +1,10 @@
+{
+  "doc_id": "eng_security_guidelines",
+  "title": "Restricted Engineering Security Guidelines",
+  "department": "engineering",
+  "allowed_roles": [
+    "engineering_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
