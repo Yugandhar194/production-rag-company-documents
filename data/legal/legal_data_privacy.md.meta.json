@@ -1,0 +1,11 @@
+{
+  "doc_id": "legal_data_privacy",
+  "title": "Privacy Request Routing",
+  "department": "legal",
+  "allowed_roles": [
+    "employee",
+    "legal_manager",
+    "executive"
+  ],
+  "sensitivity": "restricted"
+}
