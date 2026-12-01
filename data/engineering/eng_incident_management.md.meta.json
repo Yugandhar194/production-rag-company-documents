@@ -1,0 +1,11 @@
+{
+  "doc_id": "eng_incident_management",
+  "title": "Severity One Incident Response",
+  "department": "engineering",
+  "allowed_roles": [
+    "employee",
+    "engineering_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
