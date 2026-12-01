@@ -1,0 +1,12 @@
+{
+  "doc_id": "hr_travel_policy",
+  "title": "Business Travel Meals",
+  "department": "hr",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
