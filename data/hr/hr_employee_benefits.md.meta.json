@@ -1,0 +1,11 @@
+{
+  "doc_id": "hr_employee_benefits",
+  "title": "Learning Allowance",
+  "department": "hr",
+  "allowed_roles": [
+    "employee",
+    "hr_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
