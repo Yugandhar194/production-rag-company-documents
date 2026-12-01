@@ -1,0 +1,12 @@
+{
+  "doc_id": "finance_expense_policy",
+  "title": "Expense Receipt Submission",
+  "department": "finance",
+  "allowed_roles": [
+    "employee",
+    "intern",
+    "finance_manager",
+    "executive"
+  ],
+  "sensitivity": "internal"
+}
